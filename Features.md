@@ -6,8 +6,9 @@
 * Open folder
 * Open website URL
 * Launch executable program
+* Streamlabs OBS control
+* 5x4 buttons per board
 
 ## Future Features
-* Streamlabs OBS control **_(On Progress)_**
-* 5x4 buttons per board **(PRO)** **_(On Progress)_**
 * Twitter integration
+* Extention
