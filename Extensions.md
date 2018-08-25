@@ -57,7 +57,7 @@ const selections = {
 } 
 
 const execute = (action, args) => {
-  switch (category) {
+  switch (action) {
     case "study":
       doStudy(args.subject, args.note);
       break;
