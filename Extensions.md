@@ -38,7 +38,7 @@ const selections = {
       type: INPUT_METHOD.INPUT_SELECT, // Create a drop down selection field
       label: 'Subject', // Input fields label
       ref: 'subject', // Field's reference name that can be used in execute function
-      items: [ // Array of
+      items: [ // Array of drop down items
         { 
           value: 'math',
           label: 'Mathematics'
