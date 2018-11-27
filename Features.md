@@ -1,14 +1,15 @@
 ## Current Features
-* Unlimited macro button creation (4x3 buttons per board)
+* Unlimited macro button creation (4x3 buttons per board, 5x4 for PRO version)
+* GIF Support
 * OBS Studio control (OBS websocket plugin required)
+* Streamlabs OBS control
 * Keyboard macro
 * Multimedia control
 * Open folder
 * Open website URL
 * Launch executable program
-* Streamlabs OBS control
-* 5x4 buttons per board
+* Twitter integration
 
 ## Future Features
-* Twitter integration
-* Extention
+* Spotify integration
+* Twitch integration
