@@ -1,10 +1,10 @@
 # Roadmap for 2019
 
 ## Features
-- [ ] Twitch chat integration
+- [x] Twitch chat integration
 - [ ] Dynamic button
 - [ ] Switch button with two images
-- [ ] Export/Import board function
+- [x] Export/Import board function
 
 ## Others
 - [ ] Better Extension API and documentation
