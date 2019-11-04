@@ -4,9 +4,14 @@
 Please do the following settings:
 * Use different IP address available on _Possible IP Addresses_ option;
 * Make sure both device connect to the same network;
-* Allow connection in Firewall setting;
+* Check your Firewall setting (see below);
 * Turn off VPN on both sides;
 * Turn off your mobile data connection on your phone.
+
+#### Firewall settings 
+Check Firewall 's Allowed apps settings to make sure Deckboard is on the Allowed apps and features. list. 
+If it is, make sure the app directory in Path field is correct.
+![](https://user-images.githubusercontent.com/4427494/64193654-6328f680-cea7-11e9-94a0-ee9edee39873.png)
 
 #### USB connection
 Please do the following settings:
