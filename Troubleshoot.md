@@ -10,7 +10,7 @@ Please do the following settings:
 
 #### Firewall settings 
 Check Firewall 's Allowed apps settings to make sure Deckboard is on the Allowed apps and features. list. 
-If it is, make sure the app directory in Path field is correct.
+If it is on the list, make sure the app directory in Path field is correct.
 ![](https://user-images.githubusercontent.com/4427494/64193654-6328f680-cea7-11e9-94a0-ee9edee39873.png)
 
 #### USB connection
@@ -18,3 +18,6 @@ Please do the following settings:
 * Make sure ADB is installed on your computer.
 * Enable **USB Debugging** on your device.
 * If the app still cannot be connected, run command `adb reverse tcp:8500 tcp:8500` on command prompt. Then run `adb reverse --list` to see if ADB connection established.
+
+## None of this works?
+You can post the issue [here](https://github.com/rivafarabi/deckboard/issues) or send an email to support@deckboard.app along with log file (located at `C:\Users\{USER}\AppData\Roaming\Deckboard`)
