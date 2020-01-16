@@ -15,7 +15,7 @@ If it is on the list, make sure the app directory in Path field is correct.
 
 #### USB connection
 Please do the following settings:
-* Make sure ADB is installed on your computer.
+* Make sure [ADB](https://developer.android.com/studio/command-line/adb) is installed on your computer.
 * Enable **USB Debugging** on your device.
 * If the app still cannot be connected, run command `adb reverse tcp:8500 tcp:8500` on command prompt. Then run `adb reverse --list` to see if ADB connection established.
 
