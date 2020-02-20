@@ -1,5 +1,7 @@
 ## My device can't connect to my computer
 
+* For both WiFi and USB connections, make sure no software or service run in port 8500. Deckboard uses this port to host its server.
+
 #### WiFi LAN Connection
 Please do the following settings:
 * Use different IP address available on _Possible IP Addresses_ option;
