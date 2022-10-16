@@ -1,7 +1,4 @@
 ## Setup
-- Run Streamlabs OBS with _--adv-settings_ parameter
-
-![](https://raw.githubusercontent.com/rivafarabi/deckboard/master/media/slobs-setup-1.PNG)
 - Go to **Settings > Developer** in Streamlabs OBS.
 - Check **Enabled** option under **Websockets**.
 
