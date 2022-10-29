@@ -1,5 +1,5 @@
 ## Setup
-- Download and install [obs-websocket](https://obsproject.com/forum/resources/obs-websocket-remote-control-of-obs-studio-made-easy.466/) plugin.
+- If you have installed **OBS version 28** or above, you are good to go. If you have **OBS version 27 or below**, download and install [obs-websocket](https://obsproject.com/forum/resources/obs-websocket-remote-control-of-obs-studio-made-easy.466/) plugin (version 5+).
 - Once installed, you can will see **Websockets Server settings** under **Tools** in OBS Studio.
 
   ![](https://raw.githubusercontent.com/rivafarabi/deckboard/master/media/obs-setup-1.PNG)
