@@ -9,7 +9,10 @@
 * Open website URL
 * Launch executable program
 * Twitter integration
-
-## Future Features
 * Spotify integration
 * Twitch integration
+
+## Future Features
+* Discord integration
+* Now Playing button (showing media thumbnail and playback state in button)
+* Pop-up slider for media playback, OBS and Streamlabs audio volume
