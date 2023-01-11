@@ -1,8 +1,9 @@
 ## Setup
-- Go to **Settings > Developer** in Streamlabs OBS.
-- Check **Enabled** option under **Websockets**.
+- Go to **Settings > Remote Control** in Streamlabs OBS.
+- Click the obscured QR code, then click **Show details**.
+- You should see the **API token**, **Port**, and **IP addresses** like the image below.
 
-![](https://user-images.githubusercontent.com/4427494/83621414-d687a200-a5b8-11ea-9443-b06e0a7596e1.png)
+![tempsnip](https://user-images.githubusercontent.com/4427494/211857765-08a449d8-bd54-4287-9eec-496e18579c07.png)
 
 - In Deckboard app, go to **Settings** and enter the API Token and port shown in Streamlabs OBS API setting tab.
 
