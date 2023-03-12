@@ -4,9 +4,8 @@
 
   ![](https://raw.githubusercontent.com/rivafarabi/deckboard/master/media/obs-setup-1.PNG)
 - Match Server Port and Password with Deckboard server app configuration.
-
-  ![](https://raw.githubusercontent.com/rivafarabi/deckboard/master/media/obs-setup-2.PNG)
-  ![](https://raw.githubusercontent.com/rivafarabi/deckboard/master/media/obs-setup-3.PNG)
+  ![image](https://user-images.githubusercontent.com/4427494/224558134-8c699ac0-2119-437a-b6ba-b9f3a15f7ff4.png)
+  ![image](https://user-images.githubusercontent.com/4427494/224558252-623b9c0e-c3c5-4d72-b2cd-3590846a7452.png)
 
 - App will automatically connected to OBS Studio once OBS Studio launched and both port and password (optional) are matches. If not connected automatically, you can click the OBS Studio icon to connect it manually.
 
