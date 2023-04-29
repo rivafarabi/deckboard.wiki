@@ -23,7 +23,7 @@ Please do the following settings:
 
 ## OBS Studio always crashes when connected to Deckboard
 
-Because the app connected to OBS via websocket, it is unlikely that Deckboard can affect OBS directly, unless there's an installed plugin you use that has a conflict with OBS websocket server. Uninstalling the plugins related to VST or filter will probably do trick.
+Because the app connected to OBS via websocket, it is unlikely that Deckboard can affect OBS directly, unless there's an installed plugin you use that has a conflict with OBS websocket server. Uninstalling the plugins related to VST or filter will probably do trick. See this [thread](https://github.com/rivafarabi/deckboard/issues/980) for more info.
 
 ## None of this works?
 You can post the issue [here](https://github.com/rivafarabi/deckboard/issues) or send an email to support@deckboard.app along with log file (located at `C:\Users\{USER}\AppData\Roaming\Deckboard`)
