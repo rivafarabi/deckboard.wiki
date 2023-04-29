@@ -21,5 +21,9 @@ Please do the following settings:
 * Enable **USB Debugging** on your device.
 * If the app still cannot be connected, run command `adb reverse tcp:8500 tcp:8500` on command prompt. Then run `adb reverse --list` to see if ADB connection established.
 
+## OBS Studio always crashes when connected to Deckboard
+
+Because the app connected to OBS via websocket, it is unlikely that Deckboard can affect OBS directly, unless there's an installed plugin you use that has a conflict with OBS websocket server. Uninstalling the plugins related to VST or filter will probably do trick.
+
 ## None of this works?
 You can post the issue [here](https://github.com/rivafarabi/deckboard/issues) or send an email to support@deckboard.app along with log file (located at `C:\Users\{USER}\AppData\Roaming\Deckboard`)
